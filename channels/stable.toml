@@ -1,0 +1,8 @@
+name = "stable"
+nixpkgs = "github:NixOS/nixpkgs/b7c2ada94fe99c15b0dbcf4d11fd7850b957a436"
+appsChannel = "nixos-unstable"
+
+# Plugins build against the SDK snapshot in tool/ (synced from Eterna's crates/eterna-catalog by
+# scripts/marketplace/sync-catalog.sh), so the public catalog needs no other repository to build.
+[inputs]
+eterna-sdk = "path:tool/eterna-catalog"

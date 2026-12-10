@@ -1,0 +1,6 @@
+# Workflows, channel settings, the tool and the scripts: the maintainer only.
+/.github/       @kyza-builds
+/channels/      @kyza-builds
+/tool/          @kyza-builds
+/scripts/       @kyza-builds
+/.promote.toml  @kyza-builds
