@@ -1,5 +1,5 @@
 id = "eterna.hello"
 repo = "eterna-desktop/hello-plugin"
-rev = "4d0dd6b1d145f03cae6147555c26b31001b7ab67"
+rev = "bc08e9f7f7216bf5779626c2626a7ccc26ea5784"
 tier = "official"
 channels = ["stable"]
