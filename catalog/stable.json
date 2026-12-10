@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "sequence": 2,
+  "generated": "2026-12-10T01:55:51Z",
+  "expires": "2027-01-09T01:55:51Z",
+  "plugins": [
+    {
+      "id": "eterna.hello",
+      "version": "0.2.0",
+      "rev": "bc08e9f7f7216bf5779626c2626a7ccc26ea5784",
+      "storePath": "/nix/store/a4pb66afvrk4rl2hifdr2hvwsi3ipmd9-eterna-plugin-eterna.hello-0.2.0",
+      "narHash": "sha256-vGau6gaOhwi4N3+H4kWvpd5BcVE1dZmCvk/rX4FdQEQ=",
+      "sizeBytes": 14160,
+      "tier": "official",
+      "permissions": [],
+      "minimumEterna": "0.1.0",
+      "apiVersion": 3,
+      "author": "Eterna",
+      "category": "workflow",
+      "icon": "plugin",
+      "name": "Hello",
+      "permissionReasons": {},
+      "summary": "Hello, an Eterna plugin."
+    }
+  ],
+  "featured": {
+    "hero": null,
+    "shelves": []
+  }
+}
